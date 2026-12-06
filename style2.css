@@ -1,0 +1,191 @@
+/* Mengatur seluruh halaman */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    background-color: #929db1;
+    color: #222;
+}
+
+/* Bagian paling atas */
+.top-bar {
+    height: 38px;
+    background-color: #292d38;
+    border-top: 4px solid #20232d;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    gap: 25px;
+}
+
+.top-bar a {
+    color: #bfc2c9;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.top-bar a:hover {
+    color: white;
+}
+
+/* Header */
+header {
+    height: 38px;
+    background-color: #30277c;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* Navigasi */
+nav {
+    height: 31px;
+    background-color: #7187ad;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Area utama */
+main {
+    width: 540px;
+    margin: 9px auto;
+    background-color: white;
+    border: 1px solid #d3d3d3;
+    min-height: 505px;
+}
+
+/* Kotak profil */
+.profil {
+    width: 490px;
+    margin: 0 auto;
+    padding: 10px 0 15px;
+}
+
+.profil h1 {
+    text-align: center;
+    color: #30356d;
+    font-size: 18px;
+    margin: 0 0 8px;
+}
+
+/* Icon profil */
+.foto-profil {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 7px;
+    border: 3px solid #30356d;
+    border-radius: 50%;
+    background-color: white;
+    position: relative;
+}
+
+/* Kepala icon */
+.kepala {
+    position: absolute;
+    width: 20px;
+    height: 24px;
+    background-color: #2377ed;
+    border-radius: 50%;
+    top: 13px;
+    left: 25px;
+}
+
+/* Badan icon */
+.badan {
+    position: absolute;
+    width: 39px;
+    height: 30px;
+    background-color: #2377ed;
+    border-radius: 20px 20px 8px 8px;
+    left: 15px;
+    bottom: 10px;
+}
+
+/* Nama */
+.nama {
+    text-align: center;
+    color: #30356d;
+    font-size: 16px;
+    margin: 0;
+}
+
+.status {
+    text-align: center;
+    margin: 2px 0 5px;
+}
+
+hr {
+    border: 0;
+    border-top: 2px solid #222;
+    margin: 5px 0 7px;
+}
+
+/* Judul bagian */
+.judul-section {
+    height: 22px;
+    background-color: #7187ad;
+    color: #263369;
+    text-align: center;
+    font-weight: bold;
+    padding-top: 4px;
+    margin-top: 8px;
+}
+
+/* Data mahasiswa */
+.data {
+    text-align: center;
+    line-height: 15px;
+    padding: 4px 0;
+}
+
+/* Tentang saya */
+.tentang {
+    text-align: center;
+    line-height: 18px;
+    margin: 4px 0 5px;
+}
+
+/* List */
+ul {
+    margin-top: 4px;
+    margin-bottom: 5px;
+    padding-left: 25px;
+}
+
+li {
+    line-height: 14px;
+}
+
+/* Footer */
+footer {
+    height: 35px;
+    background-color: #30277c;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+}
